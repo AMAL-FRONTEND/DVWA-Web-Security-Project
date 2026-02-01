@@ -1,0 +1,15 @@
+Project Title: DVWA Web Security Project
+
+Description:
+This project is based on Damn Vulnerable Web Application (DVWA).
+The purpose is to understand common web application vulnerabilities
+in a safe lab environment.
+
+Tools Used:
+- Kali Linux
+- DVWA
+- Web Browser
+
+Learning Outcome:
+- Understanding basic web vulnerabilities
+- Practical exposure to web security testing
